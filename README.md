@@ -4,7 +4,7 @@ A Home Assistant custom component that gives an app on a car's head unit a narro
 house, and gives Home Assistant a read-only view of the car.
 
 It was built for the BMW iDrive 7 app `woodr_hass` in
-[woody-apps](https://github.com/WoodyCode23/woody-apps), on one car (a 2022 G80 M3). Nothing in it is specific to
+[bimmerapps](https://github.com/WoodyCode23/bimmerapps), on one car (a 2022 G80 M3). Nothing in it is specific to
 that car: anything that can make HTTPS requests can be the "car".
 
 ## What it does
